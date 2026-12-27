@@ -1,16 +1,39 @@
-## Hi there 👋
+# DevPragva Labs
 
-<!--
-**devpragvalabs/devpragvalabs** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+> **Build with wisdom, not just code.**
 
-Here are some ideas to get you started:
+📍 Bengaluru, India
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## About Us
+
+DevPragva Labs builds digital products end to end — from idea and design to development, deployment, and support. We guide students as they learn and grow, and we build production-ready solutions for companies.
+
+## What We Do
+
+- 🌐 **Websites** — fast, modern, and accessible websites
+- 💻 **Software** — custom applications and product development
+- 🤖 **AI** — practical AI features and intelligent products
+- 📚 **RAG** — retrieval-augmented generation over your own knowledge and documents
+- ⚙️ **Automation** — workflows and tools that remove repetitive work
+- 🎮 **Games** — interactive experiences and game development
+- 🚀 **End-to-End Delivery** — planning, design, build, launch, and iteration
+
+## Who We Work With
+
+- 🎓 **Students** — guidance, mentoring, and hands-on learning
+- 🏢 **Companies** — reliable products built to professional standards
+
+## Connect With Us
+
+Find us as **@devpragvalabs** everywhere:
+
+- 📸 Instagram: [@devpragvalabs](https://instagram.com/devpragvalabs)
+- 𝕏 X: [@devpragvalabs](https://x.com/devpragvalabs)
+- ▶️ YouTube: [@devpragvalabs](https://youtube.com/@devpragvalabs)
+- 📝 Dev.to: [@devpragvalabs](https://dev.to/devpragvalabs)
+- ✍️ Medium: [@devpragvalabs](https://medium.com/@devpragvalabs)
+- 🐙 GitHub: [@devpragvalabs](https://github.com/devpragvalabs)
+
+---
+
+*DevPragva Labs · Bengaluru, India · Build with wisdom, not just code.*
